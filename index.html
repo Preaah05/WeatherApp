@@ -1,0 +1,41 @@
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Simple Weather App</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<main class="container">
+<h1>Weather App</h1>
+
+
+<div class="search">
+<input id="locationInput" type="text" placeholder="Enter city or postcode (e.g. London)" />
+<button id="searchBtn">Get Weather</button>
+</div>
+
+
+<div id="card" class="card hidden">
+<div class="left">
+<img id="icon" src="/mnt/data/3182ad2b-a91b-460e-bd48-633c74daabd1.png" alt="weather icon" />
+</div>
+<div class="right">
+<h2 id="place"></h2>
+<p id="datetime" class="muted"></p>
+<p id="temp" class="temp"></p>
+<p id="condition" class="muted"></p>
+</div>
+</div>
+
+
+<p id="error" class="error"></p>
+
+
+<footer class="note">Powered by WeatherAPI</footer>
+</main>
+
+
+<script src="script.js"></script>
+</body>
+</html>
